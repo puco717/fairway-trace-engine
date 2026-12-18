@@ -35,16 +35,6 @@ Flags: `--tee Blue` (default; only Blue = 165 yds is configured), `--landing x,y
 `traced.mp4`, `traced_debug.mp4`, `preview_full_path.png`, `comparison.png` (+ `comparison_zoom.png`),
 `shot_tracer_final_frame.png`, `track_log.csv`, `summary.json`. Anchor and legacy runs go to `output/anchor/` and `output/legacy/`.
 
-## Shot Tracer, what its own pages say
-* https://www.shottracerapp.com/tutorial: you record or import, check that the auto-set impact frame is right (it
-  can be 1-2 frames off), and then either set a landing spot manually or press next "and allow the app to calculate
-  a landing spot for you". The recommended camera spot is a tripod about 6 paces behind the golfer, "off to the right
-  (right handed golfer) instead of straight down the line". The page also says to record more sky than ground, keep
-  recording for at least 8 s after impact, and not move the phone.
-* https://www.shottracerapp.com/post/auto-tracer (v7.1, Nov 2017): "let Shot Tracer's AI take care of figuring
-  it out for you". It describes complete start-to-finish automatic tracing for gallery videos.
-Neither page describes the algorithm. Nothing here assumes anything about its internals.
-
 ## CORRECTION: ground truth is the FRONT bunker
 Ground truth: the ball landed in the **front bunker, the white sand immediately beyond the water hazard**. It did not land where
 Shot Tracer's line ends (495,343). Shot Tracer's line is shown for reference only.
